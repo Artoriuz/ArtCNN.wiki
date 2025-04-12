@@ -8,7 +8,7 @@ My goal is to keep ArtCNN as vanilla as possible, so don't expect bleeding-edge 
 
 ### Why ReLU activations?
 
-Using ReLU instead of fancier options like the GELU or the SiLU is a deliberate choice. The quality gains from switching to different activations are difficult to justify when you take into account the performance penalty. ArtCNN is aimed at video playback and encoding, where speed matters. If you want to understand why the ReLU is faster, feel free to check [ReLU Strikes Back: Exploiting Activation Sparsity in Large Language Models](https://arxiv.org/abs/2310.04564).
+Using ReLU instead of fancier options like the GELU or the SiLU is a deliberate choice. The quality gains from switching to different activation functions are difficult to justify when you take into account the potential performance penalty.
 
 ### Why the L1 loss?
 
