@@ -6,10 +6,6 @@ The original `C` architecture is the result of the research I've conducted durin
 
 My goal is to keep ArtCNN as vanilla as possible, so don't expect bleeding-edge ideas to be adopted until they've stood the test of time.
 
-### Why ReLU activations?
-
-Using ReLU instead of fancier options like the GELU or the SiLU is a deliberate choice. The quality gains from switching to different activation functions are difficult to justify when you take into account the potential performance penalty.
-
 ### Why the L1 loss?
 
 The L1 loss (mean absolute error) is still the standard loss used to train state-of-the-art distortion-based SISR models. Researchers have attempted to design more sophisticated losses to better match human perception of quality, but ultimately the best results are often obtained by combining the L1 loss with something else, just to help it get out of local minima. This is very well detailed in [Loss Functions for Image Restoration with Neural Networks](https://research.nvidia.com/sites/default/files/pubs/2017-03_Loss-Functions-for/NN_ImgProc.pdf).
