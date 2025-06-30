@@ -157,3 +157,5 @@ pred = np.around(pred).astype(np.uint8) # Rounding and casting to uint8
 pred = cv2.cvtColor(pred, cv2.COLOR_RGB2BGR, 0) # Converting to BGR before writing
 cv2.imwrite(f"./{Path(model).stem}.png", pred) # Writing output
 ```
+
+# RGB Doubling
