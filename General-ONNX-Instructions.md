@@ -160,7 +160,7 @@ cv2.imwrite(f"./{Path(model).stem}.png", pred) # Writing output
 
 # RGB Doubling
 There are 2 distinct ways of doubling RGB images with ArtCNN:
-1. Putting each channel through the Luma model individually and then merging the result
+1. Putting each channel through the Luma model individually and then merging the result.
 2. Converting to YCbCr, doubling Luma with the Luma model, and then using this 4:2:0 intermediate as the input to the Chroma model.
 
 ## RGB Doubling using the Luma model on each RGB channel
