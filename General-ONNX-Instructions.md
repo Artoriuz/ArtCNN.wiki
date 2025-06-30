@@ -163,6 +163,9 @@ There are 2 distinct ways of doubling RGB images with ArtCNN:
 1. Putting each channel through the Luma model individually and then merging the result.
 2. Converting to YCbCr, doubling Luma with the Luma model, and then using this 4:2:0 intermediate as the input to the Chroma model.
 
+> [!IMPORTANT]
+> Using the Luma model on each channel separately tends to create images that score better on distortion metrics. However, doing this comes with channel mismatch artifacts that are perceived as colour bleeding. It's advised to use the Luma->Chroma method to get consistent results.
+
 ## RGB doubling using the Luma model on each RGB channel
 ```python
 import onnxruntime as ort
