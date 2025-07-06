@@ -288,7 +288,7 @@ print("Input shape:", input_shape)
 print("Input type:", input_type)
 
 # Load input
-input = cv2.imread("./downscaled.png", cv2.IMREAD_COLOR)
+input = cv2.imread("./input.png", cv2.IMREAD_COLOR)
 input = cv2.cvtColor(input, cv2.COLOR_BGR2RGB, 0)
 input = np.array(input).astype(np.float32) / 255.0
 input = np.clip(input, 0.0, 1.0)
