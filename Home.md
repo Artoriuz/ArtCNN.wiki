@@ -16,14 +16,14 @@ The depth to space operation is generally better than using transposed convoluti
 
 ### Why no attention mechanisms?
 
-The global average pooling layer required for channel attention is often very slow. Spatial attention offers some benefits but it isn't super convincing. ArtCNN is also small enough that I'm somewhat convinced it doesn't really need attention mechanisms to do well.
+I'm not particularly against attention mechanisms, it's just that they add a small throughput penalty for even smaller quality gains at the sizes ArtCNN is offered.
 
 ### Why no vision transformers?
 
 CNNs have a stronger inductive bias to help solve image processing tasks, this means you don't need as much data or as big of a model to get good results.
 
-Papers like [A ConvNet for the 2020s](https://arxiv.org/abs/2201.03545) and [ConvNets Match Vision Transformers at Scale](https://arxiv.org/abs/2310.16764) have also showed that CNNs are still competitive with transformers even at the scales in which they were designed to excel. This is also true against Mamba, see: [MambaOut: Do We Really Need Mamba for Vision?](https://arxiv.org/abs/2405.07992).
+Papers like [A ConvNet for the 2020s](https://arxiv.org/abs/2201.03545) and [ConvNets Match Vision Transformers at Scale](https://arxiv.org/abs/2310.16764) have also showed that CNNs are still competitive with transformers even at the scales in which they were designed to excel.
 
 ### Why Keras?
 
-I'm just familiar with Keras. I learnt a lot reading [Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow](https://www.google.com/books/edition/_/HHetDwAAQBAJ) and back when I started PyTorch wasn't as dominant in academia as it is today.
+I'm just familiar with Keras. I learnt a lot reading [Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow](https://www.google.com/books/edition/_/HHetDwAAQBAJ) and back when I started Torch wasn't as dominant in academia as it is today.
