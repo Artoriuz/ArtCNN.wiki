@@ -23,7 +23,3 @@ I'm not particularly against attention mechanisms, it's just that they add a sma
 CNNs have a stronger inductive bias to help solve image processing tasks, this means you don't need as much data or as big of a model to get good results.
 
 Papers like [A ConvNet for the 2020s](https://arxiv.org/abs/2201.03545) and [ConvNets Match Vision Transformers at Scale](https://arxiv.org/abs/2310.16764) have also showed that CNNs are still competitive with transformers even at the scales in which they were designed to excel.
-
-### Why Keras?
-
-I'm just familiar with Keras. I learnt a lot reading [Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow](https://www.google.com/books/edition/_/HHetDwAAQBAJ) and back when I started Torch wasn't as dominant in academia as it is today.
